@@ -1,26 +1,26 @@
 {
   "id": "dubai-workday-overlap",
-  "title": "Dubai workday overlap with 11 cities",
-  "edition": "1.0.0",
+  "title": "When Dubai can call eleven cities",
+  "edition": "1.1.0",
   "coverage": "2027 calendar",
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-workday-overlap",
-  "credit": "Taza (https://taza.ae), Dubai workday overlap with 11 cities, v1.0.0. Source data: Taza solar calendar · IANA time zones.",
+  "credit": "Taza (https://taza.ae), When Dubai can call eleven cities. Source data: Taza solar calendar · IANA time zones. https://doi.org/10.5281/zenodo.25669084",
   "provider": "Taza solar calendar · IANA time zones",
   "license": "CC BY 4.0",
-  "terms": "https://github.com/taza-ae/dubai-workday-overlap/blob/v1.0.0/NOTICE.md",
+  "terms": "https://github.com/taza-ae/dubai-workday-overlap/blob/main/NOTICE.md",
   "summary": "With a 09:00–18:00 schedule in both cities, Dubai and New York share one hour on 170 weekdays in 2027. On the remaining 91 weekdays their office hours do not overlap.",
   "context": "Dubai and London share five hours in the UK winter and six in British Summer Time. For an evening walk, Dubai has at least 60 minutes between 18:00 and sunset on 79 calendar dates. Check the daily table before booking a recurring call.",
   "limitations": "This is a scheduling scenario for identical local hours. Holidays, breaks, local weekends and special schedules are excluded from the assumptions. Time-zone rules may change. Sunset uses Dubai’s reference location and a clear horizon.",
   "method": "Intersect two same-date half-open windows [09:00,18:00) after converting the other city to Dubai time with the IANA time zone database. Touching endpoints count as zero. Mark Monday to Friday with 1 and retain all dates so users can apply a different week. Subtract 18:00 from Dubai sunset and floor at zero. Count daylight dates once per date, as each is repeated for 11 cities. Future changes to time zone rules may change the result when rebuilding.",
   "summary_ar": "عند افتراض دوام من التاسعة صباحاً حتى السادسة مساءً في المدينتين، تشترك دبي ولندن في خمس ساعات شتاءً وست ساعات في التوقيت الصيفي البريطاني.",
   "rows": 4015,
-  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/v1.0.0/data.csv",
-  "json": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/v1.0.0/records.json",
-  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/v1.0.0/datapackage.json",
-  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/v1.0.0/chart.png",
-  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/v1.0.0/chart.svg",
+  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/chart.svg",
   "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/embed.html",
   "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/embed.html\" title=\"Dubai workday overlap with 11 cities\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
   "inputs": [
@@ -31,5 +31,98 @@
       "url": "https://raw.githubusercontent.com/taza-ae/dubai-sunlight/1b41e0f670399c838119c6545bac723ccdbea11b/data/sun-daily.csv",
       "sha256": "2e2bf809b6ae65531e02fbc2c0c600b927ad03c7ac34e04238bc100409bde7e0"
     }
-  ]
+  ],
+  "headline": "At noon in Dubai, a one-hour call fits the working day of at least eight of eleven other cities on every Monday to Friday in 2027.",
+  "doi": "https://doi.org/10.5281/zenodo.25669084",
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-workday-overlap/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "hourly",
+      "path": "analysis/hourly.csv",
+      "rows": 187,
+      "columns": [
+        "zone",
+        "start",
+        "end",
+        "weekdays"
+      ],
+      "sha256": "c67db642a5fb2562c3bd8e62eb4192a5080fa431f4b65cec9cf87a7bac448443",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/hourly.csv"
+    },
+    {
+      "name": "shifts",
+      "path": "analysis/shifts.csv",
+      "rows": 33,
+      "columns": [
+        "zone",
+        "dubai_start",
+        "dubai_end",
+        "min_shared_min",
+        "max_shared_min",
+        "shared_hours",
+        "days_with_hour",
+        "first_fixed_hour_start",
+        "last_fixed_hour_start"
+      ],
+      "sha256": "f8efee92c82d9dba4a9693bbc150ab9b78dd84ab03f20c1ed58a6c311e9bd8dd",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/shifts.csv"
+    },
+    {
+      "name": "starts",
+      "path": "analysis/starts.csv",
+      "rows": 1864,
+      "columns": [
+        "minutes",
+        "start",
+        "end",
+        "min_cities",
+        "max_cities",
+        "city_weekdays",
+        "days_at_daily_max",
+        "always_count",
+        "always_cities"
+      ],
+      "sha256": "fa1ee99e82e4cda9e9a67c62092aea6dcc827b27c56b4d6a0cda5e65a3ab7164",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/starts.csv"
+    },
+    {
+      "name": "sunset",
+      "path": "analysis/sunset.csv",
+      "rows": 5,
+      "columns": [
+        "minutes_after_1800",
+        "calendar_days",
+        "first_day",
+        "last_day",
+        "weekdays",
+        "ny_weekdays",
+        "first_ny_weekday",
+        "last_ny_weekday"
+      ],
+      "sha256": "75639eb04dacfdd5b8481d3d5bfb748d34b0d4ef108fbf8f7719fd3b5ba4de93",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/sunset.csv"
+    },
+    {
+      "name": "weekdays",
+      "path": "analysis/weekdays.csv",
+      "rows": 261,
+      "columns": [
+        "date",
+        "at_1100",
+        "at_1200",
+        "at_1300",
+        "noon_cities",
+        "london_opens",
+        "new_york_opens",
+        "sydney_closes",
+        "ny_1700",
+        "sunset",
+        "daylight_after_1800_min"
+      ],
+      "sha256": "6991a2ea376298742a945e0f7daf5f36c0accc9b52fbe268bd502c450aaedec5",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/weekdays.csv"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-workday-overlap"
 }

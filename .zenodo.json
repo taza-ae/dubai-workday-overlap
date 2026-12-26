@@ -1,0 +1,32 @@
+{
+  "title": "When Dubai can call eleven cities",
+  "description": "<p><strong>At noon in Dubai, a one-hour call fits the working day of at least eight of eleven other cities on every Monday to Friday in 2027.</strong></p><p>With a 09:00–18:00 schedule in both cities, Dubai and New York share one hour on 170 weekdays in 2027. On the remaining 91 weekdays their office hours do not overlap. Dubai and London share five hours in the UK winter and six in British Summer Time. For an evening walk, Dubai has at least 60 minutes between 18:00 and sunset on 79 calendar dates. Check the daily table before booking a recurring call.</p><p>Intersect two same-date half-open windows [09:00,18:00) after converting the other city to Dubai time with the IANA time zone database. Touching endpoints count as zero. Mark Monday to Friday with 1 and retain all dates so users can apply a different week. Subtract 18:00 from Dubai sunset and floor at zero. Count daylight dates once per date, as each is repeated for 11 cities. Future changes to time zone rules may change the result when rebuilding.</p><p>This is a scheduling scenario for identical local hours. Holidays, breaks, local weekends and special schedules are excluded from the assumptions. Time-zone rules may change. Sunset uses Dubai’s reference location and a clear horizon.</p><p>This edition includes 4,015 core rows, 5 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-workday-overlap\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-workday-overlap\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Taza solar calendar · IANA time zones. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "time zones",
+    "work",
+    "sunset",
+    "2027",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-workday-overlap",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

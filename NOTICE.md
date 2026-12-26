@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Dubai workday overlap with 11 cities, v1.0.0. Source data: Taza solar calendar · IANA time zones.
+> Taza (https://taza.ae), When Dubai can call eleven cities, v1.1.0. Source data: Taza solar calendar · IANA time zones.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

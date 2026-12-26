@@ -1,8 +1,8 @@
 {
   "name": "dubai-workday-overlap",
-  "title": "Dubai workday overlap with 11 cities",
-  "description": "With a 09:00–18:00 schedule in both cities, Dubai and New York share one hour on 170 weekdays in 2027. On the remaining 91 weekdays their office hours do not overlap.",
-  "version": "1.0.0",
+  "title": "When Dubai can call eleven cities",
+  "description": "At noon in Dubai, a one-hour call fits the working day of at least eight of eleven other cities on every Monday to Friday in 2027.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/dubai-workday-overlap",
   "keywords": [
     "Dubai",

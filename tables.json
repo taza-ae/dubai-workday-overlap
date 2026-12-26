@@ -1,0 +1,88 @@
+[
+  {
+    "name": "hourly",
+    "path": "analysis/hourly.csv",
+    "rows": 187,
+    "columns": [
+      "zone",
+      "start",
+      "end",
+      "weekdays"
+    ],
+    "sha256": "c67db642a5fb2562c3bd8e62eb4192a5080fa431f4b65cec9cf87a7bac448443",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/hourly.csv"
+  },
+  {
+    "name": "shifts",
+    "path": "analysis/shifts.csv",
+    "rows": 33,
+    "columns": [
+      "zone",
+      "dubai_start",
+      "dubai_end",
+      "min_shared_min",
+      "max_shared_min",
+      "shared_hours",
+      "days_with_hour",
+      "first_fixed_hour_start",
+      "last_fixed_hour_start"
+    ],
+    "sha256": "f8efee92c82d9dba4a9693bbc150ab9b78dd84ab03f20c1ed58a6c311e9bd8dd",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/shifts.csv"
+  },
+  {
+    "name": "starts",
+    "path": "analysis/starts.csv",
+    "rows": 1864,
+    "columns": [
+      "minutes",
+      "start",
+      "end",
+      "min_cities",
+      "max_cities",
+      "city_weekdays",
+      "days_at_daily_max",
+      "always_count",
+      "always_cities"
+    ],
+    "sha256": "fa1ee99e82e4cda9e9a67c62092aea6dcc827b27c56b4d6a0cda5e65a3ab7164",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/starts.csv"
+  },
+  {
+    "name": "sunset",
+    "path": "analysis/sunset.csv",
+    "rows": 5,
+    "columns": [
+      "minutes_after_1800",
+      "calendar_days",
+      "first_day",
+      "last_day",
+      "weekdays",
+      "ny_weekdays",
+      "first_ny_weekday",
+      "last_ny_weekday"
+    ],
+    "sha256": "75639eb04dacfdd5b8481d3d5bfb748d34b0d4ef108fbf8f7719fd3b5ba4de93",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/sunset.csv"
+  },
+  {
+    "name": "weekdays",
+    "path": "analysis/weekdays.csv",
+    "rows": 261,
+    "columns": [
+      "date",
+      "at_1100",
+      "at_1200",
+      "at_1300",
+      "noon_cities",
+      "london_opens",
+      "new_york_opens",
+      "sydney_closes",
+      "ny_1700",
+      "sunset",
+      "daylight_after_1800_min"
+    ],
+    "sha256": "6991a2ea376298742a945e0f7daf5f36c0accc9b52fbe268bd502c450aaedec5",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-workday-overlap/main/analysis/weekdays.csv"
+  }
+]
