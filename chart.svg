@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-labelledby="title desc"><title id="title">Office hours shared with Dubai</title><desc id="desc">Hours on 1 July 2027 · 09:00 to 18:00 in each city. Kolkata 7.5, Paris 7, London 6, Tokyo 4, Sydney 3, New York 1. Selected cities. Local holidays and breaks are excluded.</desc>
+<rect width="1280" height="800" fill="#F5F9FA"/>
+<text x="55" y="66" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#077568">TAZA   /   TIME ZONES</text>
+<text x="1220" y="66" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#10284C">T A Z A . A E</text>
+<text x="55" y="137" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="51" font-weight="700" fill="#10284C">Office hours shared with Dubai</text>
+<text x="55" y="189" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="400" fill="#10284C">Hours on 1 July 2027 · 09:00 to 18:00 in each city</text>
+<text x="55" y="265.6666666666667" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Kolkata</text>
+<rect x="435" y="243.66666666666669" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="243.66666666666669" width="682.0" height="26" rx="5" fill="#B64216"/>
+<text x="1220" y="266.6666666666667" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">7.5</text>
+<text x="55" y="335.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Paris</text>
+<rect x="435" y="313.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="313.0" width="636.53" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="336.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">7</text>
+<text x="55" y="404.3333333333333" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">London</text>
+<rect x="435" y="382.3333333333333" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="382.3333333333333" width="545.6" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="405.3333333333333" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">6</text>
+<text x="55" y="473.66666666666663" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Tokyo</text>
+<rect x="435" y="451.66666666666663" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="451.66666666666663" width="363.73" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="474.66666666666663" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">4</text>
+<text x="55" y="543.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Sydney</text>
+<rect x="435" y="521.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="521.0" width="272.8" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="544.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">3</text>
+<text x="55" y="612.3333333333333" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">New York</text>
+<rect x="435" y="590.3333333333333" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="590.3333333333333" width="90.93" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="613.3333333333333" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">1</text>
+<text x="55" y="687" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#10284C">Selected cities. Local holidays and breaks are excluded.</text>
+<path d="M55 716H1220" stroke="#B2C6CB" stroke-width="2"/>
+<text x="55" y="762" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#077568">Taza  /  taza.ae     •     Taza solar calendar · IANA time zones</text>
+</svg>

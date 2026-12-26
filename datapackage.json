@@ -1,0 +1,121 @@
+{
+  "name": "dubai-workday-overlap",
+  "title": "Dubai workday overlap with 11 cities",
+  "description": "With a 09:00–18:00 schedule in both cities, Dubai and New York share one hour on 170 weekdays in 2027. On the remaining 91 weekdays their office hours do not overlap.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-workday-overlap",
+  "keywords": [
+    "Dubai",
+    "time zones",
+    "work",
+    "sunset",
+    "2027"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-sunlight",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-sunlight/1b41e0f670399c838119c6545bac723ccdbea11b/data/sun-daily.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-workday-overlap",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:b2daba634620c01396c3cd5f161d10a228924b747b617fdbd6f8ed36774e2180",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Dubai calendar date",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "Other city’s IANA zone",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "weekday",
+            "type": "integer",
+            "description": "1 Monday to Friday, 0 Saturday or Sunday",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "local_0900_in_dubai",
+            "type": "string",
+            "description": "Other city’s 09:00 in Dubai time",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "shared_minutes",
+            "type": "integer",
+            "description": "Minutes of simultaneous office hours",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "overlap_from",
+            "type": "string",
+            "description": "Start in Dubai time or blank",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "overlap_to",
+            "type": "string",
+            "description": "End in Dubai time or blank",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "sunset",
+            "type": "string",
+            "description": "Sunset in Dubai time",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "daylight_after_1800_min",
+            "type": "integer",
+            "description": "Minutes of daylight after 18:00",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

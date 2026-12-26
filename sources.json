@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/dubai-sunlight",
+    "revision": "1b41e0f670399c838119c6545bac723ccdbea11b",
+    "path": "data/sun-daily.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-sunlight/1b41e0f670399c838119c6545bac723ccdbea11b/data/sun-daily.csv",
+    "sha256": "2e2bf809b6ae65531e02fbc2c0c600b927ad03c7ac34e04238bc100409bde7e0"
+  }
+]

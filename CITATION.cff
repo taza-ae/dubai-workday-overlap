@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this release and credit the original data providers listed in NOTICE.md."
+type: software
+title: "Dubai workday overlap with 11 cities"
+abstract: "With a 09:00–18:00 schedule in both cities, Dubai and New York share one hour on 170 weekdays in 2027. On the remaining 91 weekdays their office hours do not overlap. This is a scheduling scenario for identical local hours. Holidays, breaks, local weekends and special schedules are excluded from the assumptions. Time-zone rules may change. Sunset uses Dubai’s reference location and a clear horizon. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-workday-overlap"
+url: "https://github.com/taza-ae/dubai-workday-overlap"
+license: MIT
+keywords: ["Dubai", "time zones", "work", "sunset", "2027"]
