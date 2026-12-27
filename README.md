@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-workday-overlap&utm_content=cover"><img src="cover.jpg" alt="At noon in Dubai, a one-hour call fits the working day of at least eight of eleven other cities on every Monday to Friday in 2027." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-workday-overlap/?utm_source=github&utm_medium=referral&utm_campaign=dubai-workday-overlap&utm_content=cover"><img src="cover.jpg" alt="At noon in Dubai, a one-hour call fits the working day of at least eight of eleven other cities on every Monday to Friday in 2027." width="100%"></a></p>
 
 # When Dubai can call eleven cities
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669084.svg)](https://doi.org/10.5281/zenodo.25669084) &nbsp; **2027 calendar** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669084.svg)](https://doi.org/10.5281/zenodo.25669084) &nbsp; **2027 calendar** · [Read the study on Taza](https://taza.ae/research/studies/dubai-workday-overlap/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-workday-overlap/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-workday-overlap) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
